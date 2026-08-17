@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
+    "dev": "npx concurrently \"npx tsx backend/src/server.ts\" \"npx serve frontend -p 3000\"",
+    "dev:backend": "npx tsx backend/src/server.ts",
+    "dev:frontend": "npx serve frontend -p 3000",
     "build": "tsc -p backend/tsconfig.json",
     "vercel-build": "tsc -p backend/tsconfig.json"
   },
